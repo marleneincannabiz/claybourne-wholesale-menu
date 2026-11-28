@@ -29,7 +29,7 @@
      "n": "Mango Machine",
      "t": "Sativa",
      "thc": "84.4",
-     "qty": 1083
+     "qty": 1073
     },
     {
      "n": "Pineapple Express",
@@ -77,7 +77,7 @@
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "84.3",
-     "qty": 151
+     "qty": 146
     },
     {
      "n": "Blue Dream",
@@ -123,7 +123,7 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 2157
+     "qty": 2153
     },
     {
      "n": "Face Melter",
@@ -135,7 +135,7 @@
      "n": "Fast Lane",
      "t": "Sativa",
      "thc": "26.3",
-     "qty": 798
+     "qty": 796
     }
    ]
   },
@@ -157,7 +157,7 @@
      "n": "Mango Machine",
      "t": "Sativa",
      "thc": "50.0",
-     "qty": 40
+     "qty": 21
     },
     {
      "n": "Pineapple Express",
@@ -187,7 +187,7 @@
      "n": "Black Triangle OG",
      "t": "Indica",
      "thc": "47.5",
-     "qty": 11
+     "qty": 0
     },
     {
      "n": "Grape Gasolina",
@@ -205,13 +205,13 @@
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "61.3",
-     "qty": 207
+     "qty": 191
     },
     {
      "n": "Blue Dream",
      "t": "Sativa",
      "thc": "57.7",
-     "qty": 6
+     "qty": 0
     },
     {
      "n": "Durban Poison",
@@ -235,7 +235,7 @@
      "n": "Super Sour Apple",
      "t": "Sativa",
      "thc": "52.0",
-     "qty": 346
+     "qty": 321
     }
    ]
   },
@@ -263,7 +263,7 @@
      "n": "Pineapple Express",
      "t": "Hybrid",
      "thc": "44.5",
-     "qty": 62
+     "qty": 57
     },
     {
      "n": "Lemon Cherry Gelato",
@@ -305,7 +305,7 @@
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "35.7",
-     "qty": 482
+     "qty": 481
     },
     {
      "n": "Durban Poison",
@@ -366,7 +366,7 @@
      "t": "Hybrid",
      "gen": "Claybourne In-House",
      "thc": "61.1",
-     "qty": 42
+     "qty": 17
     },
     {
      "n": "Paradise Pomelo",
@@ -378,7 +378,7 @@
      "n": "Strawberry C.R.E.A.M",
      "t": "Sativa",
      "thc": "46.0",
-     "qty": 799
+     "qty": 789
     }
    ]
   },
@@ -536,7 +536,7 @@
      "t": "Hybrid",
      "gen": "Chem 91 x Pre-98 Bubba Kush",
      "thc": "26.3",
-     "qty": 2891
+     "qty": 2873
     },
     {
      "n": "King Louis OG",
@@ -582,7 +582,7 @@
      "n": "Kush Mints",
      "t": "Hybrid",
      "thc": "36.6",
-     "qty": 1062
+     "qty": 1045
     },
     {
      "n": "Banana Sherbet",
