@@ -29,7 +29,7 @@
      "n": "Mango Machine",
      "t": "Sativa",
      "thc": "84.4",
-     "qty": 1073
+     "qty": 1074
     },
     {
      "n": "Pineapple Express",
@@ -123,7 +123,7 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 2144
+     "qty": 2146
     },
     {
      "n": "Face Melter",
@@ -135,7 +135,7 @@
      "n": "Fast Lane",
      "t": "Sativa",
      "thc": "26.3",
-     "qty": 785
+     "qty": 786
     }
    ]
   },
@@ -274,8 +274,8 @@
     {
      "n": "Wedding Cake",
      "t": "Hybrid",
-     "thc": "51.6",
-     "qty": 72
+     "thc": "39.7",
+     "qty": 77
     },
     {
      "n": "Banana OG",
@@ -378,7 +378,7 @@
      "n": "Strawberry C.R.E.A.M",
      "t": "Sativa",
      "thc": "46.0",
-     "qty": 779
+     "qty": 774
     }
    ]
   },
@@ -557,7 +557,7 @@
      "t": "Sativa",
      "gen": "African Landrace Strain",
      "thc": "25.6",
-     "qty": 1707
+     "qty": 1706
     },
     {
      "n": "Super Silver Haze",
