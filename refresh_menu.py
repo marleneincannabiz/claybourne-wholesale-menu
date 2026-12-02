@@ -261,16 +261,22 @@ def main():
     consolidated, batches = consolidate(xlsx_path, config["desc_to_cat"])
     new_data = build_data_and_batches(config, consolidated)
 
-    # sanity check: no existing category should go from >0 visible strains to 0
+    # Sanity check. A single category selling out completely is normal (the menu
+    # simply hides that card), so it must NOT block publishing. Only refuse if the
+    # feed looks broken overall: most of the visible strains vanish at once.
     floor = config["sold_out_floor"]
+    old_visible = sum(1 for c in config["categories"] for s in c["strains"] if s.get("qty", 0) >= floor)
+    new_visible = sum(1 for c in new_data for s in c["strains"] if s.get("qty", 0) >= floor)
+    if old_visible >= 10 and new_visible < old_visible * 0.4:
+        raise RuntimeError(
+            f"visible strains dropped from {old_visible} to {new_visible} -- "
+            "looks like a data problem, not normal sell-through. Refusing to publish."
+        )
     for old_cat, new_cat in zip(config["categories"], new_data):
-        old_visible = sum(1 for s in old_cat["strains"] if s.get("qty", 0) >= floor)
-        new_visible = sum(1 for s in new_cat["strains"] if s.get("qty", 0) >= floor)
-        if old_visible > 0 and new_visible == 0:
-            raise RuntimeError(
-                f"category {old_cat['id']!r} went from {old_visible} visible strains to 0 -- "
-                "looks like a data problem, not a real sellout. Refusing to publish."
-            )
+        ov = sum(1 for s in old_cat["strains"] if s.get("qty", 0) >= floor)
+        nv = sum(1 for s in new_cat["strains"] if s.get("qty", 0) >= floor)
+        if ov > 0 and nv == 0:
+            log(f"NOTE: category {old_cat['id']!r} is now fully sold out ({ov} -> 0); its card will be hidden")
 
     data_js = render_data_block(new_data)
     batches_js = render_batches_block(batches)
