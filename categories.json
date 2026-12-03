@@ -123,19 +123,19 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 2090
+     "qty": 2089
     },
     {
      "n": "Face Melter",
      "t": "Hybrid",
      "thc": "31.1",
-     "qty": 0
+     "qty": 20
     },
     {
      "n": "Fast Lane",
      "t": "Sativa",
      "thc": "26.3",
-     "qty": 709
+     "qty": 715
     }
    ]
   },
@@ -199,7 +199,7 @@
      "n": "King Louis OG",
      "t": "Indica",
      "thc": "47.6",
-     "qty": 0
+     "qty": 18
     },
     {
      "n": "Watermelon Z",
@@ -229,7 +229,7 @@
      "n": "Strawberry Cough",
      "t": "Sativa",
      "thc": "59.4",
-     "qty": 167
+     "qty": 187
     },
     {
      "n": "Super Sour Apple",
@@ -329,7 +329,7 @@
      "n": "Super Sour Apple",
      "t": "Hybrid",
      "thc": "56.5",
-     "qty": 0
+     "qty": 14
     },
     {
      "n": "Blue Dream",
@@ -395,7 +395,7 @@
      "t": "Indica",
      "gen": "Claybourne In-House",
      "thc": "32.5",
-     "qty": 5430
+     "qty": 5470
     },
     {
      "n": "Cobra Kush",
@@ -415,7 +415,7 @@
      "n": "Paradise Pomelo",
      "t": "Sativa",
      "thc": "24.2",
-     "qty": 0
+     "qty": 31
     },
     {
      "n": "The Judge",
@@ -550,14 +550,14 @@
      "t": "Indica",
      "gen": "GMO x Lurch",
      "thc": "25.4",
-     "qty": 6331
+     "qty": 6321
     },
     {
      "n": "Durban Poison",
      "t": "Sativa",
      "gen": "African Landrace Strain",
      "thc": "25.6",
-     "qty": 1672
+     "qty": 1673
     },
     {
      "n": "Super Silver Haze",
@@ -588,7 +588,7 @@
      "n": "Banana Sherbet",
      "t": "Indica",
      "thc": "29.1",
-     "qty": 5134
+     "qty": 5139
     }
    ]
   }
