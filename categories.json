@@ -65,7 +65,7 @@
      "n": "Grape Gasolina",
      "t": "Indica",
      "thc": "82.2",
-     "qty": 1381
+     "qty": 1376
     },
     {
      "n": "King Louis OG",
@@ -123,7 +123,7 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 1478
+     "qty": 1464
     },
     {
      "n": "Face Melter",
@@ -135,7 +135,7 @@
      "n": "Fast Lane",
      "t": "Sativa",
      "thc": "26.3",
-     "qty": 136
+     "qty": 112
     }
    ]
   },
@@ -151,7 +151,7 @@
      "n": "Lemon Lime Kush",
      "t": "Hybrid",
      "thc": "47.5",
-     "qty": 1372
+     "qty": 1367
     },
     {
      "n": "Mango Machine",
@@ -205,7 +205,7 @@
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "47.2",
-     "qty": 575
+     "qty": 565
     },
     {
      "n": "Blue Dream",
@@ -269,7 +269,7 @@
      "n": "Lemon Cherry Gelato",
      "t": "Hybrid",
      "thc": "40.4",
-     "qty": 318
+     "qty": 308
     },
     {
      "n": "Wedding Cake",
@@ -299,7 +299,7 @@
      "n": "King Louis OG",
      "t": "Indica",
      "thc": "43.7",
-     "qty": 112
+     "qty": 107
     },
     {
      "n": "Watermelon Z",
@@ -311,7 +311,7 @@
      "n": "Durban Poison",
      "t": "Sativa",
      "thc": "41.2",
-     "qty": 138
+     "qty": 128
     },
     {
      "n": "Peach Pie",
@@ -352,21 +352,21 @@
      "t": "Indica",
      "gen": "Claybourne In-House",
      "thc": "54.2",
-     "qty": 179
+     "qty": 169
     },
     {
      "n": "Lemon Drop Top",
      "t": "Sativa",
      "gen": "Claybourne In-House",
      "thc": "53.6",
-     "qty": 490
+     "qty": 480
     },
     {
      "n": "Cobra Kush",
      "t": "Hybrid",
      "gen": "Claybourne In-House",
      "thc": "48.9",
-     "qty": 1673
+     "qty": 1668
     },
     {
      "n": "Paradise Pomelo",
@@ -582,7 +582,7 @@
      "t": "Hybrid",
      "gen": "Skunk x Northern Lights x Haze",
      "thc": "25.0",
-     "qty": 1611
+     "qty": 1577
     },
     {
      "n": "Black Triangle OG",
