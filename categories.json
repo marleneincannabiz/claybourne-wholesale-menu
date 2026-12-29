@@ -41,7 +41,7 @@
      "n": "Lemon Cherry Gelato",
      "t": "Hybrid",
      "thc": "87.5",
-     "qty": 608
+     "qty": 456
     },
     {
      "n": "Wedding Cake",
@@ -53,7 +53,7 @@
      "n": "Banana OG",
      "t": "Indica",
      "thc": "83.2",
-     "qty": 894
+     "qty": 742
     },
     {
      "n": "Black Triangle OG",
@@ -65,7 +65,7 @@
      "n": "Grape Gasolina",
      "t": "Indica",
      "thc": "82.2",
-     "qty": 1260
+     "qty": 1179
     },
     {
      "n": "King Louis OG",
@@ -83,7 +83,7 @@
      "n": "Blue Dream",
      "t": "Sativa",
      "thc": "90.7",
-     "qty": 700
+     "qty": 598
     },
     {
      "n": "Durban Poison",
@@ -95,7 +95,7 @@
      "n": "Peach Pie",
      "t": "Sativa",
      "thc": "91.6",
-     "qty": 848
+     "qty": 746
     },
     {
      "n": "Strawberry Cough",
@@ -123,7 +123,7 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 1101
+     "qty": 1052
     },
     {
      "n": "Face Melter",
@@ -229,7 +229,7 @@
      "n": "Strawberry Cough",
      "t": "Sativa",
      "thc": "43.4",
-     "qty": 158
+     "qty": 45
     },
     {
      "n": "Super Sour Apple",
@@ -247,7 +247,7 @@
      "n": "Pink Whip",
      "t": "Hybrid",
      "thc": "49.0",
-     "qty": 948
+     "qty": 847
     },
     {
      "n": "Yuzu Arctic Raz",
@@ -259,7 +259,7 @@
      "n": "Baja Berry",
      "t": "Hybrid",
      "thc": "35.0",
-     "qty": 844
+     "qty": 622
     }
    ]
   },
@@ -383,7 +383,7 @@
      "t": "Sativa",
      "gen": "Claybourne In-House",
      "thc": "53.6",
-     "qty": 177
+     "qty": 126
     },
     {
      "n": "Cobra Kush",
@@ -402,7 +402,7 @@
      "n": "Strawberry C.R.E.A.M",
      "t": "Sativa",
      "thc": "46.0",
-     "qty": 171
+     "qty": 121
     }
    ]
   },
@@ -419,14 +419,14 @@
      "t": "Indica",
      "gen": "Claybourne In-House",
      "thc": "32.5",
-     "qty": 3320
+     "qty": 3126
     },
     {
      "n": "Cobra Kush",
      "t": "Hybrid",
      "gen": "Claybourne In-House",
      "thc": "30.0",
-     "qty": 2852
+     "qty": 2788
     },
     {
      "n": "Lemon Drop Top",
@@ -618,7 +618,7 @@
      "n": "Wedding Cake",
      "t": "Hybrid",
      "thc": "29.7",
-     "qty": 543
+     "qty": 446
     },
     {
      "n": "Kush Mints",
@@ -630,7 +630,7 @@
      "n": "Banana Sherbet",
      "t": "Indica",
      "thc": "29.1",
-     "qty": 4163
+     "qty": 4098
     }
    ]
   }
