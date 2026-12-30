@@ -29,31 +29,31 @@
      "n": "Mango Machine",
      "t": "Sativa",
      "thc": "84.4",
-     "qty": 1899
+     "qty": 1894
     },
     {
      "n": "Pineapple Express",
      "t": "Hybrid",
      "thc": "91.8",
-     "qty": 590
+     "qty": 569
     },
     {
      "n": "Lemon Cherry Gelato",
      "t": "Hybrid",
      "thc": "87.5",
-     "qty": 445
+     "qty": 435
     },
     {
      "n": "Wedding Cake",
      "t": "Hybrid",
      "thc": "82.8",
-     "qty": 625
+     "qty": 615
     },
     {
      "n": "Banana OG",
      "t": "Indica",
      "thc": "83.2",
-     "qty": 721
+     "qty": 711
     },
     {
      "n": "Black Triangle OG",
@@ -65,49 +65,49 @@
      "n": "Grape Gasolina",
      "t": "Indica",
      "thc": "82.2",
-     "qty": 1097
+     "qty": 1086
     },
     {
      "n": "King Louis OG",
      "t": "Indica",
      "thc": "85.6",
-     "qty": 370
+     "qty": 360
     },
     {
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "84.3",
-     "qty": 46
+     "qty": 40
     },
     {
      "n": "Blue Dream",
      "t": "Sativa",
      "thc": "90.7",
-     "qty": 526
+     "qty": 505
     },
     {
      "n": "Durban Poison",
      "t": "Sativa",
      "thc": "86.7",
-     "qty": 740
+     "qty": 729
     },
     {
      "n": "Peach Pie",
      "t": "Sativa",
      "thc": "91.6",
-     "qty": 698
+     "qty": 687
     },
     {
      "n": "Strawberry Cough",
      "t": "Sativa",
      "thc": "84.3",
-     "qty": 432
+     "qty": 707
     },
     {
      "n": "Super Sour Apple",
      "t": "Sativa",
      "thc": "87.5",
-     "qty": 921
+     "qty": 912
     }
    ]
   },
@@ -123,7 +123,7 @@
      "n": "Bake Sale",
      "t": "Hybrid",
      "thc": "26.6",
-     "qty": 972
+     "qty": 959
     },
     {
      "n": "Face Melter",
@@ -157,7 +157,7 @@
      "n": "Mango Machine",
      "t": "Sativa",
      "thc": "45.6",
-     "qty": 599
+     "qty": 556
     },
     {
      "n": "Pineapple Express",
@@ -169,13 +169,13 @@
      "n": "Lemon Cherry Gelato",
      "t": "Hybrid",
      "thc": "46.4",
-     "qty": 761
+     "qty": 763
     },
     {
      "n": "Wedding Cake",
      "t": "Hybrid - Indica Dom",
      "thc": "52.8",
-     "qty": 346
+     "qty": 334
     },
     {
      "n": "Banana OG",
@@ -187,7 +187,7 @@
      "n": "Black Triangle OG",
      "t": "Indica",
      "thc": "48.2",
-     "qty": 257
+     "qty": 248
     },
     {
      "n": "Grape Gasolina",
@@ -199,13 +199,13 @@
      "n": "King Louis OG",
      "t": "Indica",
      "thc": "47.6",
-     "qty": 153
+     "qty": 131
     },
     {
      "n": "Watermelon Z",
      "t": "Hybrid",
      "thc": "47.2",
-     "qty": 224
+     "qty": 216
     },
     {
      "n": "Blue Dream",
@@ -229,37 +229,37 @@
      "n": "Strawberry Cough",
      "t": "Sativa",
      "thc": "43.4",
-     "qty": 15
+     "qty": 0
     },
     {
      "n": "Super Sour Apple",
      "t": "Sativa",
      "thc": "52.8",
-     "qty": 1512
+     "qty": 1483
     },
     {
      "n": "Kiwi Dragon",
      "t": "Hybrid",
      "thc": "56.2",
-     "qty": 978
+     "qty": 946
     },
     {
      "n": "Pink Whip",
      "t": "Hybrid",
      "thc": "49.0",
-     "qty": 792
+     "qty": 771
     },
     {
      "n": "Yuzu Arctic Raz",
      "t": "Hybrid",
      "thc": "53.6",
-     "qty": 788
+     "qty": 756
     },
     {
      "n": "Baja Berry",
      "t": "Hybrid",
      "thc": "35.0",
-     "qty": 567
+     "qty": 545
     }
    ]
   },
@@ -293,7 +293,7 @@
      "n": "Lemon Cherry Gelato",
      "t": "Hybrid",
      "thc": "40.4",
-     "qty": 275
+     "qty": 264
     },
     {
      "n": "Wedding Cake",
@@ -305,7 +305,7 @@
      "n": "Banana OG",
      "t": "Indica",
      "thc": "42.0",
-     "qty": 429
+     "qty": 418
     },
     {
      "n": "Black Triangle OG",
@@ -317,7 +317,7 @@
      "n": "Grape Gasolina",
      "t": "Indica",
      "thc": "34.6",
-     "qty": 414
+     "qty": 412
     },
     {
      "n": "King Louis OG",
@@ -383,14 +383,14 @@
      "t": "Sativa",
      "gen": "Claybourne In-House",
      "thc": "53.6",
-     "qty": 83
+     "qty": 72
     },
     {
      "n": "Cobra Kush",
      "t": "Hybrid",
      "gen": "Claybourne In-House",
      "thc": "48.9",
-     "qty": 1377
+     "qty": 1351
     },
     {
      "n": "Paradise Pomelo",
@@ -402,7 +402,7 @@
      "n": "Strawberry C.R.E.A.M",
      "t": "Sativa",
      "thc": "46.0",
-     "qty": 100
+     "qty": 83
     }
    ]
   },
@@ -419,14 +419,14 @@
      "t": "Indica",
      "gen": "Claybourne In-House",
      "thc": "32.5",
-     "qty": 2998
+     "qty": 2980
     },
     {
      "n": "Cobra Kush",
      "t": "Hybrid",
      "gen": "Claybourne In-House",
      "thc": "30.0",
-     "qty": 2642
+     "qty": 2624
     },
     {
      "n": "Lemon Drop Top",
@@ -493,7 +493,7 @@
      "n": "GMO",
      "t": "Hybrid",
      "thc": "32.5",
-     "qty": 1022
+     "qty": 1021
     },
     {
      "n": "Super Silver Haze",
@@ -564,7 +564,7 @@
      "t": "Hybrid",
      "gen": "Trainwreck x Hawaiian",
      "thc": "20.3",
-     "qty": 53
+     "qty": 42
     },
     {
      "n": "Lemon Cherry Gelato",
@@ -578,7 +578,7 @@
      "t": "Hybrid",
      "gen": "Chem 91 x Pre-98 Bubba Kush",
      "thc": "26.3",
-     "qty": 1583
+     "qty": 1566
     },
     {
      "n": "King Louis OG",
@@ -592,7 +592,7 @@
      "t": "Indica",
      "gen": "GMO x Lurch",
      "thc": "25.4",
-     "qty": 4480
+     "qty": 4446
     },
     {
      "n": "Durban Poison",
@@ -606,7 +606,7 @@
      "t": "Hybrid",
      "gen": "Skunk x Northern Lights x Haze",
      "thc": "25.0",
-     "qty": 1397
+     "qty": 1363
     },
     {
      "n": "Black Triangle OG",
@@ -618,19 +618,19 @@
      "n": "Wedding Cake",
      "t": "Hybrid",
      "thc": "29.7",
-     "qty": 347
+     "qty": 317
     },
     {
      "n": "Kush Mints",
      "t": "Hybrid",
      "thc": "36.6",
-     "qty": 7
+     "qty": 8
     },
     {
      "n": "Banana Sherbet",
      "t": "Indica",
      "thc": "29.1",
-     "qty": 3998
+     "qty": 3964
     }
    ]
   }
